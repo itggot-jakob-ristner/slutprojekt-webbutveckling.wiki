@@ -14,3 +14,11 @@ Fått klart hela layout.rb och main.css för stasis på desktop
 
 ### Vad ska jag göra nästa gång?
 börja skapa innehållet på alla desktop sidor
+
+## 2018-05-18
+
+### Vad har jag gjort idag?
+fixat layout css filen för mobila sidor
+
+### Vad ska jag göra nästa gång?
+göra innehållet på alla mobile sidor
